@@ -1,0 +1,13 @@
+# Ignore large data files that exceed GitHub's 100MB limit
+asset/*.osm.pbf
+data/*.mbtiles
+
+# Ignore temporary and source files from Planetiler
+sources/
+tmp/
+*.tsv.gz
+
+# Ignore local notes/dev files
+notes.txt
+.DS_Store
+Thumbs.db

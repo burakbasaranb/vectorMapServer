@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>Türkiye Vektör Harita Testi</title>
+    <meta name="viewport" content="initial-scale=1,maximum-scale=1,user-scalable=no" />
+    <!-- MapLibre GL JS kullanıyoruz (Ücretsiz ve Token gerektirmez) -->
+    <script src="https://unpkg.com/maplibre-gl@latest/dist/maplibre-gl.js"></script>
+    <link href="https://unpkg.com/maplibre-gl@latest/dist/maplibre-gl.css" rel="stylesheet" />
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        #map {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="map"></div>
+    <script>
+        // mapboxgl yerine maplibregl kullanıyoruz
+        const map = new maplibregl.Map({
+            container: 'map',
+            // style URL'sini basic yerine basic-preview olarak güncelleyin
+            style: 'http://localhost:8090/styles/basic-preview/style.json',
+            center: [29.0106, 41.0508], // Girdiğiniz koordinatlar (İstanbul civarı)
+            zoom: 10
+        });
+
+
+    </script>
+</body>
+
+</html>

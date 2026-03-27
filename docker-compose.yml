@@ -1,0 +1,10 @@
+services:
+  tileserver:
+    image: maptiler/tileserver-gl
+    container_name: vector-map-server
+    volumes:
+      - ./data:/data
+    ports:
+      - "8090:8080"
+    command: --mbtiles turkey.mbtiles
+    restart: always
